@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-20T10:51:15Z",
+  "generated_at": "2026-12-03T13:38:03Z",
   "configured_repositories": 25,
-  "failed_repositories": 16,
-  "total_audited_files": 574,
-  "recipe_and_append_files": 422,
-  "files_containing_patches": 41,
+  "failed_repositories": 0,
+  "total_audited_files": 11244,
+  "recipe_and_append_files": 4738,
+  "files_containing_patches": 1484,
   "repositories": [
     {
       "full_name": "rdkcentral/poky",
@@ -111,26 +111,26 @@
     {
       "repository": "rdkcentral/poky",
       "layer": "upstream",
-      "recipes": 0,
-      "files": 0
+      "recipes": 1062,
+      "files": 2742
     },
     {
       "repository": "rdkcentral/meta-openembedded",
       "layer": "upstream",
-      "recipes": 0,
-      "files": 0
+      "recipes": 2561,
+      "files": 5234
     },
     {
       "repository": "rdkcentral/meta-virtualization",
       "layer": "upstream",
-      "recipes": 0,
-      "files": 0
+      "recipes": 211,
+      "files": 571
     },
     {
       "repository": "rdkcentral/meta-clang",
       "layer": "upstream",
-      "recipes": 0,
-      "files": 0
+      "recipes": 20,
+      "files": 28
     },
     {
       "repository": "rdkcentral/meta-python2",
@@ -147,8 +147,8 @@
     {
       "repository": "rdkcentral/meta-rdk-oss-reference",
       "layer": "oss",
-      "recipes": 0,
-      "files": 0
+      "recipes": 357,
+      "files": 1259
     },
     {
       "repository": "rdkcentral/meta-oss-reference-development",
@@ -171,8 +171,8 @@
     {
       "repository": "rdk-e/meta-rdk-oss-ext",
       "layer": "oss",
-      "recipes": 0,
-      "files": 0
+      "recipes": 4,
+      "files": 16
     },
     {
       "repository": "rdk-e/rdke-oss-manifest",
@@ -195,38 +195,38 @@
     {
       "repository": "rdkcentral/meta-oss-common-config",
       "layer": "oss-config",
-      "recipes": 0,
-      "files": 0
+      "recipes": 3,
+      "files": 87
     },
     {
       "repository": "rdk-e/meta-rdk-oss-ext-vendor",
       "layer": "vendor",
-      "recipes": 0,
-      "files": 0
+      "recipes": 1,
+      "files": 2
     },
     {
       "repository": "rdk-e/meta-oss-vendor-realtek",
       "layer": "vendor",
-      "recipes": 0,
-      "files": 0
+      "recipes": 25,
+      "files": 558
     },
     {
       "repository": "rdk-e/meta-oss-vendor-amlogic",
       "layer": "vendor",
-      "recipes": 0,
-      "files": 0
+      "recipes": 30,
+      "files": 76
     },
     {
       "repository": "rdk-e/meta-oss-vendor-broadcom",
       "layer": "vendor",
-      "recipes": 0,
-      "files": 0
+      "recipes": 22,
+      "files": 48
     },
     {
       "repository": "rdk-e/meta-oss-vendor-mtk",
       "layer": "vendor",
-      "recipes": 0,
-      "files": 0
+      "recipes": 18,
+      "files": 44
     },
     {
       "repository": "rdkcentral/meta-rdk-oss-ext-middleware",
@@ -243,14 +243,14 @@
     {
       "repository": "rdk-e/meta-image-assembler",
       "layer": "assembler",
-      "recipes": 0,
-      "files": 0
+      "recipes": 1,
+      "files": 2
     },
     {
       "repository": "rdk-e/meta-cspc-image-assembler",
       "layer": "assembler",
-      "recipes": 0,
-      "files": 0
+      "recipes": 1,
+      "files": 3
     },
     {
       "repository": "rdkcentral/build-scripts",
@@ -260,84 +260,22 @@
     }
   ],
   "files_by_layer": {
+    "assembler": 5,
     "build-tools": 2,
     "middleware": 8,
-    "oss": 12,
-    "upstream": 552
+    "oss": 1287,
+    "oss-config": 87,
+    "upstream": 9127,
+    "vendor": 728
   },
   "files_by_type": {
-    "bb": 416,
-    "bbappend": 6,
-    "conf": 11,
-    "inc": 45,
-    "patch": 86,
-    "service": 1,
-    "sh": 9
+    "bb": 4404,
+    "bbappend": 334,
+    "conf": 300,
+    "inc": 714,
+    "patch": 5166,
+    "service": 154,
+    "sh": 172
   },
-  "failures": [
-    {
-      "repository": "rdkcentral/poky",
-      "error": "Command '['git', 'clone', '--depth', '1', 'https://github.com/rdkcentral/poky.git', 'C:\\\\Users\\\\CSHARPA\\\\OneDrive - Capgemini\\\\Desktop\\\\Comcast\\\\Audit_Report\\\\meta-oss-reference-release\\\\reports\\\\oss-audit\\\\.audit-clones\\\\rdkcentral__poky']' returned non-zero exit status 128."
-    },
-    {
-      "repository": "rdkcentral/meta-openembedded",
-      "error": "Command '['git', 'clone', '--depth', '1', 'https://github.com/rdkcentral/meta-openembedded.git', 'C:\\\\Users\\\\CSHARPA\\\\OneDrive - Capgemini\\\\Desktop\\\\Comcast\\\\Audit_Report\\\\meta-oss-reference-release\\\\reports\\\\oss-audit\\\\.audit-clones\\\\rdkcentral__meta-openembedded']' returned non-zero exit status 128."
-    },
-    {
-      "repository": "rdkcentral/meta-virtualization",
-      "error": "Command '['git', 'clone', '--depth', '1', 'https://github.com/rdkcentral/meta-virtualization.git', 'C:\\\\Users\\\\CSHARPA\\\\OneDrive - Capgemini\\\\Desktop\\\\Comcast\\\\Audit_Report\\\\meta-oss-reference-release\\\\reports\\\\oss-audit\\\\.audit-clones\\\\rdkcentral__meta-virtualization']' returned non-zero exit status 128."
-    },
-    {
-      "repository": "rdkcentral/meta-clang",
-      "error": "Command '['git', 'clone', '--depth', '1', 'https://github.com/rdkcentral/meta-clang.git', 'C:\\\\Users\\\\CSHARPA\\\\OneDrive - Capgemini\\\\Desktop\\\\Comcast\\\\Audit_Report\\\\meta-oss-reference-release\\\\reports\\\\oss-audit\\\\.audit-clones\\\\rdkcentral__meta-clang']' returned non-zero exit status 128."
-    },
-    {
-      "repository": "rdkcentral/meta-rdk-oss-reference",
-      "error": "Command '['git', 'clone', '--depth', '1', 'https://github.com/rdkcentral/meta-rdk-oss-reference.git', 'C:\\\\Users\\\\CSHARPA\\\\OneDrive - Capgemini\\\\Desktop\\\\Comcast\\\\Audit_Report\\\\meta-oss-reference-release\\\\reports\\\\oss-audit\\\\.audit-clones\\\\rdkcentral__meta-rdk-oss-reference']' returned non-zero exit status 128."
-    },
-    {
-      "repository": "rdk-e/meta-rdk-oss-ext",
-      "error": "Command '['git', 'clone', '--depth', '1', 'https://github.com/rdk-e/meta-rdk-oss-ext.git', 'C:\\\\Users\\\\CSHARPA\\\\OneDrive - Capgemini\\\\Desktop\\\\Comcast\\\\Audit_Report\\\\meta-oss-reference-release\\\\reports\\\\oss-audit\\\\.audit-clones\\\\rdk-e__meta-rdk-oss-ext']' returned non-zero exit status 128."
-    },
-    {
-      "repository": "rdk-e/rdke-oss-manifest",
-      "error": "Command '['git', 'clone', '--depth', '1', 'https://github.com/rdk-e/rdke-oss-manifest.git', 'C:\\\\Users\\\\CSHARPA\\\\OneDrive - Capgemini\\\\Desktop\\\\Comcast\\\\Audit_Report\\\\meta-oss-reference-release\\\\reports\\\\oss-audit\\\\.audit-clones\\\\rdk-e__rdke-oss-manifest']' returned non-zero exit status 128."
-    },
-    {
-      "repository": "rdkcentral/meta-oss-common-config",
-      "error": "Command '['git', 'clone', '--depth', '1', 'https://github.com/rdkcentral/meta-oss-common-config.git', 'C:\\\\Users\\\\CSHARPA\\\\OneDrive - Capgemini\\\\Desktop\\\\Comcast\\\\Audit_Report\\\\meta-oss-reference-release\\\\reports\\\\oss-audit\\\\.audit-clones\\\\rdkcentral__meta-oss-common-config']' returned non-zero exit status 128."
-    },
-    {
-      "repository": "rdk-e/meta-rdk-oss-ext-vendor",
-      "error": "Command '['git', 'clone', '--depth', '1', 'https://github.com/rdk-e/meta-rdk-oss-ext-vendor.git', 'C:\\\\Users\\\\CSHARPA\\\\OneDrive - Capgemini\\\\Desktop\\\\Comcast\\\\Audit_Report\\\\meta-oss-reference-release\\\\reports\\\\oss-audit\\\\.audit-clones\\\\rdk-e__meta-rdk-oss-ext-vendor']' returned non-zero exit status 128."
-    },
-    {
-      "repository": "rdk-e/meta-oss-vendor-realtek",
-      "error": "Command '['git', 'clone', '--depth', '1', 'https://github.com/rdk-e/meta-oss-vendor-realtek.git', 'C:\\\\Users\\\\CSHARPA\\\\OneDrive - Capgemini\\\\Desktop\\\\Comcast\\\\Audit_Report\\\\meta-oss-reference-release\\\\reports\\\\oss-audit\\\\.audit-clones\\\\rdk-e__meta-oss-vendor-realtek']' returned non-zero exit status 128."
-    },
-    {
-      "repository": "rdk-e/meta-oss-vendor-amlogic",
-      "error": "Command '['git', 'clone', '--depth', '1', 'https://github.com/rdk-e/meta-oss-vendor-amlogic.git', 'C:\\\\Users\\\\CSHARPA\\\\OneDrive - Capgemini\\\\Desktop\\\\Comcast\\\\Audit_Report\\\\meta-oss-reference-release\\\\reports\\\\oss-audit\\\\.audit-clones\\\\rdk-e__meta-oss-vendor-amlogic']' returned non-zero exit status 128."
-    },
-    {
-      "repository": "rdk-e/meta-oss-vendor-broadcom",
-      "error": "Command '['git', 'clone', '--depth', '1', 'https://github.com/rdk-e/meta-oss-vendor-broadcom.git', 'C:\\\\Users\\\\CSHARPA\\\\OneDrive - Capgemini\\\\Desktop\\\\Comcast\\\\Audit_Report\\\\meta-oss-reference-release\\\\reports\\\\oss-audit\\\\.audit-clones\\\\rdk-e__meta-oss-vendor-broadcom']' returned non-zero exit status 128."
-    },
-    {
-      "repository": "rdk-e/meta-oss-vendor-mtk",
-      "error": "Command '['git', 'clone', '--depth', '1', 'https://github.com/rdk-e/meta-oss-vendor-mtk.git', 'C:\\\\Users\\\\CSHARPA\\\\OneDrive - Capgemini\\\\Desktop\\\\Comcast\\\\Audit_Report\\\\meta-oss-reference-release\\\\reports\\\\oss-audit\\\\.audit-clones\\\\rdk-e__meta-oss-vendor-mtk']' returned non-zero exit status 128."
-    },
-    {
-      "repository": "rdk-e/rdke-assembler-manifest",
-      "error": "Command '['git', 'clone', '--depth', '1', 'https://github.com/rdk-e/rdke-assembler-manifest.git', 'C:\\\\Users\\\\CSHARPA\\\\OneDrive - Capgemini\\\\Desktop\\\\Comcast\\\\Audit_Report\\\\meta-oss-reference-release\\\\reports\\\\oss-audit\\\\.audit-clones\\\\rdk-e__rdke-assembler-manifest']' returned non-zero exit status 128."
-    },
-    {
-      "repository": "rdk-e/meta-image-assembler",
-      "error": "Command '['git', 'clone', '--depth', '1', 'https://github.com/rdk-e/meta-image-assembler.git', 'C:\\\\Users\\\\CSHARPA\\\\OneDrive - Capgemini\\\\Desktop\\\\Comcast\\\\Audit_Report\\\\meta-oss-reference-release\\\\reports\\\\oss-audit\\\\.audit-clones\\\\rdk-e__meta-image-assembler']' returned non-zero exit status 128."
-    },
-    {
-      "repository": "rdk-e/meta-cspc-image-assembler",
-      "error": "Command '['git', 'clone', '--depth', '1', 'https://github.com/rdk-e/meta-cspc-image-assembler.git', 'C:\\\\Users\\\\CSHARPA\\\\OneDrive - Capgemini\\\\Desktop\\\\Comcast\\\\Audit_Report\\\\meta-oss-reference-release\\\\reports\\\\oss-audit\\\\.audit-clones\\\\rdk-e__meta-cspc-image-assembler']' returned non-zero exit status 128."
-    }
-  ]
+  "failures": []
 }
