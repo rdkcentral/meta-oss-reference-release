@@ -1403,8 +1403,8 @@ def main() -> None:
     detailed_output_dir = args.detailed_output_dir or output_dir
     detailed_output_dir.mkdir(parents=True, exist_ok=True)
     
-    date_str = datetime.fromisoformat(generated_at.replace('Z', '+00:00')).strftime('%Y-%m-%d')
-    detailed_report_name = f"oss_audit_report_{date_str}.md"
+    # Always use the same filename for the detailed report
+    detailed_report_name = "oss_audit_report.md"
     
     write_detailed_markdown_report(
         detailed_output_dir / detailed_report_name,
